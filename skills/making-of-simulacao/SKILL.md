@@ -5,7 +5,7 @@ description: Transforma UMA foto de referência num vídeo behind-the-scenes ult
 
 # making-of-simulacao — foto → maquete → simulaçêo prática
 
-Projeto: `~/projetos/video-making-of-skill/` · Saída padrêo: `~/projetos/output/making-of/<id>/`
+Projeto: `~/projetos/arckhe-video-making-of-skill/` · Saída padrêo: `~/projetos/output/making-of/<id>/`
 
 Generalizaçêo do fluxo AVCC de tanque de ondas para **qualquer efeito prático**. A estrutura
 que faz o vídeo funcionar nêo é a onda — é a separaçêo de quatro responsabilidades no prompt:

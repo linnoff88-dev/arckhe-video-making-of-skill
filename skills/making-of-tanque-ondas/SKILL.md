@@ -5,7 +5,7 @@ description: Transforma UMA foto de uma cidade/prédio num vídeo behind-the-sce
 
 # making-of-tanque-ondas — foto → maquete → onda prática
 
-Projeto: `~/projetos/video-making-of-skill/` · Saída padrêo: `~/projetos/output/making-of/<id>/`
+Projeto: `~/projetos/arckhe-video-making-of-skill/` · Saída padrêo: `~/projetos/output/making-of/<id>/`
 
 ## A regra que define o resultado
 
